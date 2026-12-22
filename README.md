@@ -1,7 +1,9 @@
 <div align="center">
 
 # Hi, I'm Anand Kumar 👋
-**Full-Stack Developer • Building Production Web Apps, Desktop Tools & IoT Systems**
+**Full-Stack Developer • Electronics & Tech Hobbyist • Pushing Everyday Tech to Its Limits**
+
+*I love solving real-world problems with software, hardware, and deep system tinkering.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://gonaboyina-anand-kumar-portfolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-anandgonaboyina-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anandgonaboyina)
@@ -108,7 +110,21 @@
 
 **Hardware & Tools:**
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
+**Creative & Local AI:**
+![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
 </div>
+
+---
+
+### ⚙️ Beyond Code: Hardware & Tinkering
+
+* **Electronics & IoT:** Building custom microcontroller setups with **ESP32-S3**, **Arduino**, **74HC595** shift registers, **NE555** timers, **RF modules**, and **WS2812B** addressable LEDs.
+* **System Modding & Local AI:** Dual-booting **Windows 11 & Ubuntu**, deep Android customization (**KernelSU/Magisk**, **Zygisk**, **LSPosed**), desktop automation scripts, and running local LLMs via **Ollama**.
+* **Visuals & Motion:** Video editing and motion graphics in **Adobe Premiere Pro**, **Photoshop**, and **KineMaster**.
