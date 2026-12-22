@@ -80,6 +80,7 @@
 | Project | What It Does | Links |
 | :--- | :--- | :--- |
 | **Personal Portfolio** | My full-stack developer portfolio built with Next.js & MySQL | [Live](https://gonaboyina-anand-kumar-portfolio.vercel.app/) • [Repo](https://github.com/anandgonaboyina/my_portfolio/tree/main) |
+| **Tasky (MERN Task Manager)** | First full-stack app built with React & Node.js featuring JWT auth, email verification & CRUD task workflows | [Live](https://task-manager-mern-full-stack.vercel.app/) • [Repo](https://github.com/anandgonaboyina/TaskManager_MERN_FullStack) |
 | **LeetHub v4 (Extended Fork)** | Enhanced Chrome extension (unpacked) extending LeetHub v3 with a grouped/sorted UI and organized folder syncing for **Striver's A2Z DSA Sheet** | [Repo](https://github.com/anandgonaboyina/LeetHub-v3-extended-chormeExtention-for-Striver-A2Z-DSA-Sheet) |
 | **My LeetCode & A2Z Solutions** | Clean, topic-organized C++ solutions archive (100+ problems synced automatically via my custom LeetHub extension) | [Repo](https://github.com/anandgonaboyina/myLeetCodeSolutions) |
 
